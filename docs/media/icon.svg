@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Sv39 page tables with a copy-on-write fork</title>
+  <rect width="128" height="128" rx="24" fill="#0B1315"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M64 74v14H32v12m32-12h32v12" fill="none" stroke="#F59E0B" stroke-width="5"/>
+    <path d="M20 60l44 22 44-22M20 46l44 22 44-22" fill="none" stroke="#0F766E" stroke-width="7"/>
+    <path d="M20 32l44-22 44 22-44 22z" fill="#0F766E" stroke="#0F766E" stroke-width="5"/>
+    <path d="M35 25l44 22m-30-29 44 22M35 40l44-22M49 47l44-22" fill="none" stroke="#0B1315" stroke-width="3"/>
+    <path d="M49 32l15-7 15 7-15 7z" fill="#F59E0B" stroke="#F59E0B" stroke-width="2"/>
+    <rect x="21" y="99" width="22" height="14" rx="3" fill="#0B1315" stroke="#0F766E" stroke-width="5"/>
+    <rect x="83" y="97" width="26" height="18" rx="4" fill="#F59E0B"/>
+    <path d="M96 103v6" stroke="#0B1315" stroke-width="4"/>
+  </g>
+</svg>

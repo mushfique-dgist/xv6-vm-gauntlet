@@ -1,0 +1,172 @@
+/* FaultLab + CopyoutLab stage compositions (owned by lab-fault-copyout) */
+
+.pipe {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  column-gap: 44px;
+  row-gap: 64px;
+  align-items: stretch;
+}
+
+.pipe .node {
+  min-height: 118px;
+  justify-content: flex-start;
+}
+
+.pipe-big {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 2.25rem;
+  line-height: 1;
+  color: var(--bone);
+}
+
+.node.active .pipe-big {
+  color: var(--amber);
+}
+
+.node.bad .pipe-big {
+  color: var(--crimson-hi);
+}
+
+.node.good .pipe-big {
+  color: var(--emerald);
+}
+
+.pipe-verdict {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.node.bad .pipe-verdict {
+  color: var(--crimson-hi);
+}
+
+.node.good .pipe-verdict {
+  color: var(--emerald);
+}
+
+.node.active .pipe-verdict {
+  color: var(--amber);
+}
+
+.regs {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  padding: 12px 14px;
+  border-radius: var(--r-md);
+  border: 1px dashed var(--ink-4);
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.regs .r {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  align-items: baseline;
+}
+
+.regs .k {
+  color: var(--bone-3);
+  min-width: 6ch;
+}
+
+.regs .v {
+  color: var(--bone);
+  font-weight: 700;
+}
+
+.regs .n {
+  color: var(--bone-3);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+}
+
+/* Kernel lane above the P1 | RAM | P2 memory map (copyout lab) */
+.kern-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: stretch;
+}
+
+.kern-row .node {
+  min-height: 0;
+}
+
+.kern-tag {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bone-3);
+}
+
+.node.active .kern-tag {
+  color: var(--amber);
+}
+
+.node.bad .kern-tag {
+  color: var(--crimson-hi);
+}
+
+.node.good .kern-tag {
+  color: var(--emerald);
+}
+
+.stage-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-md);
+  align-items: start;
+}
+
+.regs-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 210px;
+}
+
+.copies {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+  color: var(--bone-3);
+}
+
+.copies b {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--bone);
+}
+
+.copies.zero b {
+  color: var(--emerald);
+}
+
+.copies.one b {
+  color: var(--amber);
+}
+
+@media (max-width: 900px) {
+  .pipe {
+    column-gap: 24px;
+  }
+  .stage-pair {
+    grid-template-columns: 1fr;
+  }
+}
